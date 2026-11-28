@@ -10,8 +10,8 @@ Using only information known at the close of day *t*, can gradient boosting and 
 
 | Step | What |
 | --- | --- |
-| Volatility | Parkinson and Garman-Klass estimators from daily open, high, low, close (^GSPC) |
-| Target | Average daily variance over the next 5 trading days |
+| Volatility | Parkinson estimator from daily high and low (^GSPC); Garman-Klass from 2014 on as a robustness check |
+| Target | Average daily Parkinson volatility over the next 5 trading days |
 | Baseline | HAR: linear regression on 1-, 5- and 22-day averages of past volatility |
 | Baseline + regime | HAR + regime dummies (normal, crisis; calm = reference) |
 | ML models | Gradient boosting; LSTM with about 20 days of input |
@@ -45,4 +45,4 @@ Open the notebooks in Google Colab in numeric order. Each notebook installs what
 
 ## Limitations
 
-Range-based estimators (Parkinson, Garman-Klass) ignore overnight jumps and are noisier than realized volatility from intraday data.
+Range-based estimators (Parkinson, Garman-Klass) ignore overnight jumps and are noisier than realized volatility from intraday data. Yahoo's S&P 500 open prices before 2014 are often a copy of the previous day's close, so Garman-Klass is only used from 2014 on.
