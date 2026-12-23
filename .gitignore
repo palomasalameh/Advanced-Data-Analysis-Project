@@ -1,5 +1,18 @@
+# Python and Jupyter
 __pycache__/
-.ipynb_checkpoints/
-.DS_Store
 *.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Computer and editor files
+.DS_Store
+.vscode/
 .env
+
+# Yahoo Finance prices and everything built from them: re-created by notebooks 01 to 03
+data/raw/sp500_ohlc.csv
+data/processed/*
+!data/processed/.gitkeep
+
+# Temporary files of notebook 08 (one per finished test year)
+results/forecasts/lstm_by_year/
