@@ -11,6 +11,8 @@ Python 3.12 with Jupyter. From the project folder:
 pip install -r requirements.txt
 ```
 
+On Nuvolos this can take 20 to 30 minutes, because it replaces the installed TensorFlow. It also prints a version warning about packages that this project does not use (`gpflow`, `tf-keras`, `nuvolos-odbc`), which can be ignored.
+
 ## What to run
 
 Run the notebooks in `notebooks/` in this order, each one from top to bottom (Restart Kernel and Run All Cells). Each notebook saves what the next one loads.
@@ -26,12 +28,13 @@ Run the notebooks in `notebooks/` in this order, each one from top to bottom (Re
 | `07_regimes` | Market regimes, HAR + regime dummies, boosting + regime |
 | `08_lstm` | LSTM with and without the regime |
 | `09_evaluation` | Final errors, Diebold-Mariano tests and figures |
+| `10_har_extended` | HAR with the VIX and with all inputs: is it the model or the information? |
 
 `notebooks/helpers.py` holds the settings and functions that several notebooks share.
 
 ## Running time and outputs
 
-About 15 minutes in total on a 4-core CPU: notebook 08 takes about 10 minutes, notebooks 06 and 07 about 2 minutes each, and the others a few seconds. No GPU is needed.
+The full run takes about one hour on Nuvolos (1 CPU, no GPU): notebook 08 takes about 48 minutes, notebooks 06 and 07 about 1.5 minutes each, and the others a few seconds. No hardware beyond Nuvolos is needed. The saved results in `results/` come from that run. Boosting and LSTM results can differ slightly on other hardware or package versions.
 
 - `results/forecasts/`: the forecasts of every model for every test day, 2010 to 2025
 - `results/tables/`: all tables

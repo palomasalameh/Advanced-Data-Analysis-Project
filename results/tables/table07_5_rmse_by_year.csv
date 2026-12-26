@@ -1,0 +1,17 @@
+,har,har_regime,boosting,boosting_regime,best (RMSE)
+2010,4.623,4.581,5.479,5.359,har_regime
+2011,5.567,5.534,5.414,5.416,boosting
+2012,2.26,2.213,2.083,2.075,boosting_regime
+2013,2.559,2.488,2.255,2.258,boosting
+2014,3.28,3.228,2.851,2.849,boosting_regime
+2015,4.199,4.14,3.89,3.873,boosting_regime
+2016,3.205,3.099,2.913,2.874,boosting_regime
+2017,1.65,1.714,1.944,1.901,har
+2018,5.543,5.474,5.894,5.894,har_regime
+2019,3.337,3.232,2.98,3.113,boosting
+2020,8.776,8.82,7.451,7.492,boosting
+2021,3.763,3.79,3.583,3.481,boosting_regime
+2022,4.519,4.376,4.403,4.332,boosting_regime
+2023,2.38,2.231,2.077,2.076,boosting_regime
+2024,2.907,2.87,2.808,2.81,boosting
+2025,6.95,6.821,6.22,6.19,boosting_regime

@@ -8,6 +8,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from scipy import stats
 from sklearn.ensemble import HistGradientBoostingRegressor
 from sklearn.mixture import GaussianMixture
 
@@ -108,3 +109,41 @@ def score_table(fc, models, metric):
     t = pd.DataFrame({name: {m: metric(g["actual"], g[m]) for m in models} for name, g in groups}).T
     t["days"] = [len(g) for _, g in groups]
     return t.round(3)
+
+
+# ---------- Diebold-Mariano test ----------
+H   = 5   # forecast horizon in days
+LAG = 4   # HAC lag = H - 1, because overlapping targets share 4 days
+
+
+def newey_west_var(d, lag=LAG):
+    """Long-run variance of d with Bartlett weights (Newey-West). Always >= 0."""
+    d = d - d.mean()
+    T = len(d)
+    v = np.dot(d, d) / T
+    for k in range(1, lag + 1):
+        w = 1 - k / (lag + 1)
+        v += 2 * w * np.dot(d[k:], d[:-k]) / T
+    return v
+
+
+def dm_test(actual, f_a, f_b, loss="squared", h=H, lag=LAG, mask=None):
+    """Diebold-Mariano test of model A vs model B. Negative DM = A has smaller errors.
+    mask (True/False per day, same order as the data): only those days count, but the days stay in
+    calendar order and the other days contribute 0, so the HAC lags still refer to real neighbours."""
+    e_a, e_b = np.asarray(actual - f_a), np.asarray(actual - f_b)
+    if loss == "squared":
+        d = e_a ** 2 - e_b ** 2
+    else:
+        d = np.abs(e_a) - np.abs(e_b)
+    if mask is not None:
+        d = d * np.asarray(mask, dtype=float)
+    T = len(d)
+    dm = d.mean() / np.sqrt(newey_west_var(d, lag) / T)
+    hln = np.sqrt((T + 1 - 2 * h + h * (h - 1) / T) / T)   # Harvey-Leybourne-Newbold correction
+    stat = dm * hln
+    p = 2 * stats.t.sf(abs(stat), df=T - 1)                  # two-sided
+    return stat, p
+
+
+def stars(p): return "***" if p < 0.01 else "**" if p < 0.05 else "*" if p < 0.10 else ""

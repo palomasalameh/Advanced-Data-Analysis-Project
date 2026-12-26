@@ -1,0 +1,9 @@
+comparison,all days,calm,normal,crisis
+HAR + regime vs HAR,-1.82*,-4.67***,-2.54**,-0.05
+Boosting vs HAR,-2.37**,-2.51**,-1.14,-1.80*
+Boosting + regime vs HAR,-2.44**,-2.58***,-1.39,-1.81*
+LSTM vs HAR,-3.58***,-2.82***,-1.91*,-2.57**
+LSTM + regime vs HAR,-3.43***,-2.79***,-2.70***,-1.90*
+Boosting + regime vs Boosting,-1.37,-0.60,-1.23,-0.77
+LSTM + regime vs LSTM,+0.82,+0.06,-1.76*,+1.36
+LSTM vs Boosting,-0.64,-0.81,-1.88*,+0.03

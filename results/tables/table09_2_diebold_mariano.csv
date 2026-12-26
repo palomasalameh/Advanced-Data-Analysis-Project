@@ -1,0 +1,65 @@
+loss,days,comparison,n,DM,p-value,sig
+squared,all days,HAR + regime vs HAR,4024,-1.82,0.069,*
+squared,all days,Boosting vs HAR,4024,-2.37,0.018,**
+squared,all days,Boosting + regime vs HAR,4024,-2.44,0.015,**
+squared,all days,LSTM vs HAR,4024,-3.58,0.0,***
+squared,all days,LSTM + regime vs HAR,4024,-3.43,0.001,***
+squared,all days,Boosting + regime vs Boosting,4024,-1.37,0.171,
+squared,all days,LSTM + regime vs LSTM,4024,0.82,0.414,
+squared,all days,LSTM vs Boosting,4024,-0.64,0.519,
+squared,calm,HAR + regime vs HAR,1971,-4.67,0.0,***
+squared,calm,Boosting vs HAR,1971,-2.51,0.012,**
+squared,calm,Boosting + regime vs HAR,1971,-2.58,0.01,***
+squared,calm,LSTM vs HAR,1971,-2.82,0.005,***
+squared,calm,LSTM + regime vs HAR,1971,-2.79,0.005,***
+squared,calm,Boosting + regime vs Boosting,1971,-0.6,0.547,
+squared,calm,LSTM + regime vs LSTM,1971,0.06,0.956,
+squared,calm,LSTM vs Boosting,1971,-0.81,0.42,
+squared,normal,HAR + regime vs HAR,1673,-2.54,0.011,**
+squared,normal,Boosting vs HAR,1673,-1.14,0.254,
+squared,normal,Boosting + regime vs HAR,1673,-1.39,0.166,
+squared,normal,LSTM vs HAR,1673,-1.91,0.057,*
+squared,normal,LSTM + regime vs HAR,1673,-2.7,0.007,***
+squared,normal,Boosting + regime vs Boosting,1673,-1.23,0.22,
+squared,normal,LSTM + regime vs LSTM,1673,-1.76,0.078,*
+squared,normal,LSTM vs Boosting,1673,-1.88,0.061,*
+squared,crisis,HAR + regime vs HAR,380,-0.05,0.957,
+squared,crisis,Boosting vs HAR,380,-1.8,0.071,*
+squared,crisis,Boosting + regime vs HAR,380,-1.81,0.07,*
+squared,crisis,LSTM vs HAR,380,-2.57,0.01,**
+squared,crisis,LSTM + regime vs HAR,380,-1.9,0.058,*
+squared,crisis,Boosting + regime vs Boosting,380,-0.77,0.443,
+squared,crisis,LSTM + regime vs LSTM,380,1.36,0.174,
+squared,crisis,LSTM vs Boosting,380,0.03,0.975,
+absolute,all days,HAR + regime vs HAR,4024,-1.48,0.138,
+absolute,all days,Boosting vs HAR,4024,-2.72,0.007,***
+absolute,all days,Boosting + regime vs HAR,4024,-2.98,0.003,***
+absolute,all days,LSTM vs HAR,4024,-5.45,0.0,***
+absolute,all days,LSTM + regime vs HAR,4024,-5.03,0.0,***
+absolute,all days,Boosting + regime vs Boosting,4024,-1.2,0.231,
+absolute,all days,LSTM + regime vs LSTM,4024,0.95,0.34,
+absolute,all days,LSTM vs Boosting,4024,-3.94,0.0,***
+absolute,calm,HAR + regime vs HAR,1971,-5.24,0.0,***
+absolute,calm,Boosting vs HAR,1971,-2.79,0.005,***
+absolute,calm,Boosting + regime vs HAR,1971,-3.06,0.002,***
+absolute,calm,LSTM vs HAR,1971,-3.75,0.0,***
+absolute,calm,LSTM + regime vs HAR,1971,-4.01,0.0,***
+absolute,calm,Boosting + regime vs Boosting,1971,-1.87,0.061,*
+absolute,calm,LSTM + regime vs LSTM,1971,-0.34,0.737,
+absolute,calm,LSTM vs Boosting,1971,-1.96,0.05,**
+absolute,normal,HAR + regime vs HAR,1673,-0.11,0.913,
+absolute,normal,Boosting vs HAR,1673,-1.22,0.223,
+absolute,normal,Boosting + regime vs HAR,1673,-1.42,0.157,
+absolute,normal,LSTM vs HAR,1673,-3.27,0.001,***
+absolute,normal,LSTM + regime vs HAR,1673,-3.27,0.001,***
+absolute,normal,Boosting + regime vs Boosting,1673,-0.68,0.495,
+absolute,normal,LSTM + regime vs LSTM,1673,0.31,0.755,
+absolute,normal,LSTM vs Boosting,1673,-3.42,0.001,***
+absolute,crisis,HAR + regime vs HAR,380,1.33,0.185,
+absolute,crisis,Boosting vs HAR,380,-1.27,0.203,
+absolute,crisis,Boosting + regime vs HAR,380,-1.31,0.192,
+absolute,crisis,LSTM vs HAR,380,-2.93,0.003,***
+absolute,crisis,LSTM + regime vs HAR,380,-2.02,0.043,**
+absolute,crisis,Boosting + regime vs Boosting,380,-0.18,0.858,
+absolute,crisis,LSTM + regime vs LSTM,380,1.19,0.233,
+absolute,crisis,LSTM vs Boosting,380,-1.63,0.102,

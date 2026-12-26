@@ -1,0 +1,25 @@
+days,model,n,RMSE,MAE,RMSE vs HAR,MAE vs HAR
+all days,HAR,4024,4.483,2.828,1.0,1.0
+all days,HAR + regime,4024,4.434,2.806,0.989,0.992
+all days,Boosting,4024,4.233,2.711,0.944,0.959
+all days,Boosting + regime,4024,4.217,2.702,0.941,0.955
+all days,LSTM,4024,4.2,2.615,0.937,0.925
+all days,LSTM + regime,4024,4.241,2.633,0.946,0.931
+calm,HAR,1971,2.755,1.968,1.0,1.0
+calm,HAR + regime,1971,2.678,1.894,0.972,0.962
+calm,Boosting,1971,2.646,1.865,0.96,0.948
+calm,Boosting + regime,1971,2.642,1.855,0.959,0.943
+calm,LSTM,1971,2.633,1.832,0.956,0.931
+calm,LSTM + regime,1971,2.633,1.828,0.956,0.929
+normal,HAR,1673,4.756,3.226,1.0,1.0
+normal,HAR + regime,1673,4.7,3.223,0.988,0.999
+normal,Boosting,1673,4.672,3.152,0.982,0.977
+normal,Boosting + regime,1673,4.656,3.141,0.979,0.974
+normal,LSTM,1673,4.604,3.025,0.968,0.938
+normal,LSTM + regime,1673,4.552,3.033,0.957,0.94
+crisis,HAR,380,8.595,5.542,1.0,1.0
+crisis,HAR + regime,380,8.587,5.697,0.999,1.028
+crisis,Boosting,380,7.574,5.165,0.881,0.932
+crisis,Boosting + regime,380,7.53,5.157,0.876,0.931
+crisis,LSTM,380,7.583,4.878,0.882,0.88
+crisis,LSTM + regime,380,7.954,5.053,0.925,0.912
