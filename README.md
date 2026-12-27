@@ -3,6 +3,8 @@
 This project tests whether gradient boosting and an LSTM forecast the S&P 500's average daily volatility over the next 5 trading days more accurately than a HAR baseline, using only information known at the close of the day.
 It also tests whether adding a market-regime label (calm, normal, crisis) improves the forecasts, especially in high-volatility periods.
 
+- **Paper:** [paper/paper.pdf](paper/paper.pdf)
+
 ## Installation
 
 Python 3.12 with Jupyter. From the project folder:
@@ -28,19 +30,19 @@ Run the notebooks in `notebooks/` in this order, each one from top to bottom (Re
 | `07_regimes` | Market regimes, HAR + regime dummies, boosting + regime |
 | `08_lstm` | LSTM with and without the regime |
 | `09_evaluation` | Final errors, Diebold-Mariano tests and figures |
-| `10_har_extended` | HAR with the VIX and with all inputs: is it the model or the information? |
+| `10_har_extended` | Is it the model or the information? HAR with more inputs, boosting and LSTM without the VIX, and two practical examples (Value-at-Risk and volatility targeting) |
 
 `notebooks/helpers.py` holds the settings and functions that several notebooks share.
 
 ## Running time and outputs
 
-The full run takes about one hour on Nuvolos (1 CPU, no GPU): notebook 08 takes about 48 minutes, notebooks 06 and 07 about 1.5 minutes each, and the others a few seconds. No hardware beyond Nuvolos is needed. The saved results in `results/` come from that run. Boosting and LSTM results can differ slightly on other hardware or package versions.
+The full run takes about one and a half hours on Nuvolos (1 CPU, no GPU): notebook 08 takes about 48 minutes, notebook 10 about 30 minutes, notebooks 06 and 07 about 1.5 minutes each, and the others a few seconds. No hardware beyond Nuvolos is needed. The saved results in `results/` come from that run. Boosting and LSTM results can differ slightly on other hardware or package versions.
 
 - `results/forecasts/`: the forecasts of every model for every test day, 2010 to 2025
 - `results/tables/`: all tables
 - `results/figures/`: all figures
 
-Notebook 08 saves each finished test year in `results/forecasts/lstm_by_year/` and skips finished years when it is run again. Delete that folder to train from zero.
+Notebooks 08 and 10 save each finished LSTM test year in `results/forecasts/lstm_by_year/` and `results/forecasts/lstm_novix_by_year/`, and skip finished years when they are run again. Delete these folders to train from zero.
 
 ## Data sources and licences
 

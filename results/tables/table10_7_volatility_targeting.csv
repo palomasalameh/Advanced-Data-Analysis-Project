@@ -1,0 +1,7 @@
+strategy,end value ($),volatility (% per year),worst fall (%),Covid loss ($)
+Hold the index,6050000.0,17.3,-33.9,339000.0
+HAR,4280000.0,12.2,-20.3,175000.0
+HAR + VIX,3970000.0,11.9,-20.1,161000.0
+HAR + all inputs,3750000.0,11.9,-19.9,169000.0
+Boosting,3770000.0,12.2,-20.7,165000.0
+LSTM,3840000.0,12.5,-21.5,187000.0

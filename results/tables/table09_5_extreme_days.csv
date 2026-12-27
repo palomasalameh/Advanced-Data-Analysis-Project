@@ -1,0 +1,4 @@
+model,days,% of squared error,% of absolute error
+HAR,40,38.9,9.4
+Boosting,40,36.7,9.1
+LSTM,40,39.7,9.7

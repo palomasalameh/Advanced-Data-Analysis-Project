@@ -1,0 +1,5 @@
+model,without VIX,with VIX,gain,DM,p-value,sig
+HAR (past volatility only),4.483,4.136,0.346,-3.37,0.001,***
+HAR + returns and spread,4.237,4.106,0.131,-2.51,0.012,**
+Boosting,4.387,4.233,0.153,-2.05,0.041,**
+LSTM,4.292,4.2,0.092,-2.02,0.043,**

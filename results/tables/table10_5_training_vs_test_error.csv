@@ -1,0 +1,3 @@
+,training years (average),test years
+HAR + all inputs,0.251,0.305
+Boosting,0.235,0.317

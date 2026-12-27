@@ -1,0 +1,7 @@
+limit based on,days,expected,exceeded,exceeded on crisis days,crisis days,average limit ($),total loss beyond the limit ($)
+Fixed limit (no model),3524,35,37,20,278,30400.0,483000.0
+HAR,3524,35,42,7,278,24700.0,352000.0
+HAR + VIX,3524,35,40,5,278,24000.0,263000.0
+HAR + all inputs,3524,35,35,3,278,24500.0,245000.0
+Boosting,3524,35,42,5,278,24700.0,263000.0
+LSTM,3524,35,41,5,278,24600.0,294000.0
