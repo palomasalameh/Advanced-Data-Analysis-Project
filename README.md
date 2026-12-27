@@ -4,6 +4,7 @@ This project tests whether gradient boosting and an LSTM forecast the S&P 500's 
 It also tests whether adding a market-regime label (calm, normal, crisis) improves the forecasts, especially in high-volatility periods.
 
 - **Paper:** [paper/paper.pdf](paper/paper.pdf)
+- **Video (about 15 minutes):** [Watch the presentation](https://drive.google.com/file/d/12Kq_8K_wc3f4vqMpOSHTN1_U67dINv7k/view?usp=sharing)
 
 ## Installation
 
